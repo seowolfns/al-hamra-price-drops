@@ -1,36 +1,19 @@
 [
   {
-    "id": "176032552",
-    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-marjan-island-nikki-beach-residences-176032552.html",
-    "title": "Water View Apartment | Nikki Beach | Good deal",
+    "id": "160078729",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-marjan-island-jw-marriott-residences-160078729.html",
+    "title": "GENUINE RESALE | WYNN VIEW | 900K BELOW OP",
     "type": "Apartment",
-    "location": "Nikki Beach Residences, Al Marjan Island, Ras Al Khaimah",
-    "price": 3333547,
+    "location": "JW Marriott Residences, Al Marjan Island, Ras Al Khaimah",
+    "price": 4900000,
     "beds": "2",
     "baths": "3",
-    "sqft": 1338,
-    "price_sqft": 2491,
-    "old_price": 3499000,
-    "new_price": 3333547,
-    "drop_aed": 165453,
-    "drop_pct": 4.7,
-    "detected_at": "2026-11-27T12:23:26.388109Z"
-  },
-  {
-    "id": "178256809",
-    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-marjan-island-pacific-pacific-bora-bora-178256809.html",
-    "title": "PRICE DROP| VACANT FURNISHED STUDIO| HIGH FLOOR",
-    "type": "Apartment",
-    "location": "Pacific Bora Bora, Pacific, Al Marjan Island, Ras Al Khaimah",
-    "price": 620000,
-    "beds": "studio",
-    "baths": "1",
-    "sqft": 445,
-    "price_sqft": 1393,
-    "old_price": 640000,
-    "new_price": 620000,
-    "drop_aed": 20000,
-    "drop_pct": 3.1,
-    "detected_at": "2026-11-27T12:23:26.387843Z"
+    "sqft": 1354,
+    "price_sqft": 3618,
+    "old_price": 5100000,
+    "new_price": 4900000,
+    "drop_aed": 200000,
+    "drop_pct": 3.9,
+    "detected_at": "2026-11-28T11:40:17.233463Z"
   }
 ]
