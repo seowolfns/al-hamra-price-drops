@@ -1,19 +1,19 @@
 [
   {
-    "id": "166526117",
-    "url": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-ras-al-khaimah-al-hamra-village-aila-homes-166526117.html",
-    "title": "RESALE | STEPS TO THE POOL | 35% PAID",
-    "type": "Townhouse",
-    "location": "Aila Homes, Al Hamra Village, Ras Al Khaimah",
-    "price": 2850000,
-    "beds": "3",
-    "baths": "5",
-    "sqft": 2109,
-    "price_sqft": 1351,
-    "old_price": 3000000,
-    "new_price": 2850000,
-    "drop_aed": 150000,
-    "drop_pct": 5.0,
-    "detected_at": "2026-11-29T10:48:48.958395Z"
+    "id": "171483530",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-hamra-village-marina-residences-phase-3-west-171483530.html",
+    "title": "Tenanted High Rent for 2 years | New Marina | High Floor",
+    "type": "Apartment",
+    "location": "West, Marina Residences Phase 3, Al Hamra Village, Ras Al Khaimah",
+    "price": 490000,
+    "beds": "studio",
+    "baths": "1",
+    "sqft": 497,
+    "price_sqft": 985,
+    "old_price": 498000,
+    "new_price": 490000,
+    "drop_aed": 8000,
+    "drop_pct": 1.6,
+    "detected_at": "2026-11-30T12:03:45.238747Z"
   }
 ]
