@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "id": "179171536",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-mina-al-arab-malibu-179171536.html",
+    "title": "HURRY! Unfurnished 3BR + Maid Malibu for Sale",
+    "type": "Apartment",
+    "location": "Malibu, Mina Al Arab, Ras Al Khaimah",
+    "price": 2830000,
+    "beds": "3",
+    "baths": "5",
+    "sqft": 3250,
+    "price_sqft": 870,
+    "old_price": 3000000,
+    "new_price": 2830000,
+    "drop_aed": 170000,
+    "drop_pct": 5.7,
+    "detected_at": "2026-12-05T10:55:55.917296Z"
+  },
+  {
+    "id": "175100324",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-mina-al-arab-hayat-island-bayviews-175100324.html",
+    "title": "1BR | Sea & Lagoon Views | AED 1.08M",
+    "type": "Apartment",
+    "location": "Bayviews, Hayat Island, Mina Al Arab, Ras Al Khaimah",
+    "price": 1020000,
+    "beds": "1",
+    "baths": "2",
+    "sqft": 813,
+    "price_sqft": 1254,
+    "old_price": 1080000,
+    "new_price": 1020000,
+    "drop_aed": 60000,
+    "drop_pct": 5.6,
+    "detected_at": "2026-12-05T10:55:55.917432Z"
+  }
+]
