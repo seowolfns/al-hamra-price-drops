@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "180955490",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-ras-al-khaimah-al-marjan-island-danah-bay-180955490.html",
+    "title": "Brand New | Vacant | Private Beach Access",
+    "type": "Townhouse",
+    "location": "Danah Bay, Al Marjan Island, Ras Al Khaimah",
+    "price": 3100000,
+    "beds": "2",
+    "baths": "3",
+    "sqft": 2518,
+    "price_sqft": 1231,
+    "old_price": 3200000,
+    "new_price": 3100000,
+    "drop_aed": 100000,
+    "drop_pct": 3.1,
+    "detected_at": "2026-12-07T11:18:06.207646Z"
+  }
+]
