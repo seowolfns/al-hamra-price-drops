@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "id": "180494369",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-marjan-island-oceano-180494369.html",
+    "title": "BELOW OP | CLOSE TO CASINO | BEACH ACCESS",
+    "type": "Apartment",
+    "location": "Oceano, Al Marjan Island, Ras Al Khaimah",
+    "price": 4550000,
+    "beds": "2",
+    "baths": "3",
+    "sqft": 1811,
+    "price_sqft": 2512,
+    "old_price": 4750000,
+    "new_price": 4550000,
+    "drop_aed": 200000,
+    "drop_pct": 4.2,
+    "detected_at": "2026-12-10T16:45:57.158099Z"
+  },
+  {
+    "id": "184678710",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-marjan-island-nikki-beach-residences-184678710.html",
+    "title": "High Floor 16th | Wynn Casino Island | Marjan!",
+    "type": "Apartment",
+    "location": "Nikki Beach Residences, Al Marjan Island, Ras Al Khaimah",
+    "price": 2190000,
+    "beds": "1",
+    "baths": "2",
+    "sqft": 921,
+    "price_sqft": 2377,
+    "old_price": 2250000,
+    "new_price": 2190000,
+    "drop_aed": 60000,
+    "drop_pct": 2.7,
+    "detected_at": "2026-12-10T16:45:57.158069Z"
+  }
+]
