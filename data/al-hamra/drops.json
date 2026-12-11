@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "id": "154630041",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-ras-al-khaimah-al-hamra-village-falcon-island-falcon-island-north-154630041.html",
+    "title": "CANAL-FACING | LUXURY LIVING | GREAT INVESTMENT",
+    "type": "Villa",
+    "location": "Falcon Island North, Falcon Island, Al Hamra Village, Ras Al Khaimah",
+    "price": 5700000,
+    "beds": "4",
+    "baths": "7",
+    "sqft": 2513,
+    "price_sqft": 2268,
+    "old_price": 6000000,
+    "new_price": 5700000,
+    "drop_aed": 300000,
+    "drop_pct": 5.0,
+    "detected_at": "2026-12-11T18:36:41.383872Z"
+  },
+  {
+    "id": "177341855",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-ras-al-khaimah-al-hamra-village-bayti-townhouses-177341855.html",
+    "title": "3-Bedroom ensuite + Maid | SALE | Motivated Seller",
+    "type": "Townhouse",
+    "location": "Bayti Townhouses, Al Hamra Village, Ras Al Khaimah",
+    "price": 2100000,
+    "beds": "3",
+    "baths": "4",
+    "sqft": 2800,
+    "price_sqft": 750,
+    "old_price": 2200000,
+    "new_price": 2100000,
+    "drop_aed": 100000,
+    "drop_pct": 4.5,
+    "detected_at": "2026-12-11T18:36:41.383993Z"
+  },
+  {
+    "id": "184710020",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-hamra-village-royal-breeze-royal-breeze-5-184710020.html",
+    "title": "Lagoon View and Mountain I Unfurnished I Vacant",
+    "type": "Apartment",
+    "location": "Royal Breeze 5, Royal Breeze, Al Hamra Village, Ras Al Khaimah",
+    "price": 430000,
+    "beds": "studio",
+    "baths": "1",
+    "sqft": 461,
+    "price_sqft": 932,
+    "old_price": 449000,
+    "new_price": 430000,
+    "drop_aed": 19000,
+    "drop_pct": 4.2,
+    "detected_at": "2026-12-11T18:36:41.383765Z"
+  }
+]
