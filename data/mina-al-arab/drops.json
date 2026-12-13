@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "185614482",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-mina-al-arab-hayat-island-bay-residences-185614482.html",
+    "title": "UNIQUE SEA VIEW LUXURY 1BR - NO COMMISSION",
+    "type": "Apartment",
+    "location": "Bay Residences, Hayat Island, Mina Al Arab, Ras Al Khaimah",
+    "price": 1390000,
+    "beds": "1",
+    "baths": "1",
+    "sqft": 839,
+    "price_sqft": 1656,
+    "old_price": 1470000,
+    "new_price": 1390000,
+    "drop_aed": 80000,
+    "drop_pct": 5.4,
+    "detected_at": "2026-12-13T18:20:37.621326Z"
+  }
+]
