@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "id": "180948969",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-ras-al-khaimah-al-hamra-village-falcon-island-falcon-island-north-180948969.html",
+    "title": "HOT DEAL BEFORE END OF YEAR | BEACH FRONT",
+    "type": "Villa",
+    "location": "Falcon Island North, Falcon Island, Al Hamra Village, Ras Al Khaimah",
+    "price": 5200000,
+    "beds": "4",
+    "baths": "6",
+    "sqft": 4650,
+    "price_sqft": 1118,
+    "old_price": 6200000,
+    "new_price": 5200000,
+    "drop_aed": 1000000,
+    "drop_pct": 16.1,
+    "detected_at": "2026-12-14T17:49:35.958398Z"
+  },
+  {
+    "id": "185616527",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-hamra-village-marina-residences-phase-3-185616527.html",
+    "title": "DESIGNED 1BR | LAGOON VIEW | NO COMMISSION",
+    "type": "Apartment",
+    "location": "Marina Residences Phase 3, Al Hamra Village, Ras Al Khaimah",
+    "price": 1190000,
+    "beds": "1",
+    "baths": "2",
+    "sqft": 821,
+    "price_sqft": 1449,
+    "old_price": 1370000,
+    "new_price": 1190000,
+    "drop_aed": 180000,
+    "drop_pct": 13.1,
+    "detected_at": "2026-12-14T17:49:35.958178Z"
+  },
+  {
+    "id": "161416250",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-ras-al-khaimah-al-hamra-village-aila-homes-161416250.html",
+    "title": "Distress Deal | Prime Corner Semi-Detached Villa",
+    "type": "Townhouse",
+    "location": "Aila Homes, Al Hamra Village, Ras Al Khaimah",
+    "price": 3160000,
+    "beds": "3",
+    "baths": "4",
+    "sqft": 2899,
+    "price_sqft": 1090,
+    "old_price": 3224000,
+    "new_price": 3160000,
+    "drop_aed": 64000,
+    "drop_pct": 2.0,
+    "detected_at": "2026-12-14T17:49:35.958136Z"
+  }
+]

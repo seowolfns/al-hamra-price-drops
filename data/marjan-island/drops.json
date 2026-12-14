@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "id": "186454889",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-marjan-island-rosso-bay-residence-186454889.html",
+    "title": "High Floor COMMUNITY POOL/ Garden view Good ROI",
+    "type": "Apartment",
+    "location": "Rosso Bay Residence, Al Marjan Island, Ras Al Khaimah",
+    "price": 1460000,
+    "beds": "1",
+    "baths": "2",
+    "sqft": 847,
+    "price_sqft": 1723,
+    "old_price": 1520000,
+    "new_price": 1460000,
+    "drop_aed": 60000,
+    "drop_pct": 3.9,
+    "detected_at": "2026-12-14T18:44:30.353173Z"
+  },
+  {
+    "id": "186454868",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-marjan-island-rosso-bay-residence-186454868.html",
+    "title": "DISTRESS DEAL | HIGH FLOOR | 169K UNDER THE OP",
+    "type": "Apartment",
+    "location": "Rosso Bay Residence, Al Marjan Island, Ras Al Khaimah",
+    "price": 1450000,
+    "beds": "1",
+    "baths": "2",
+    "sqft": 847,
+    "price_sqft": 1711,
+    "old_price": 1500000,
+    "new_price": 1450000,
+    "drop_aed": 50000,
+    "drop_pct": 3.3,
+    "detected_at": "2026-12-14T18:44:30.353547Z"
+  }
+]
