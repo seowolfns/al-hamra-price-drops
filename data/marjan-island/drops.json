@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "187801629",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-marjan-island-nikki-beach-residences-187801629.html",
+    "title": "850K UNDER OP |FULL CASINO/SEA VIEW|RLD WAIVED",
+    "type": "Apartment",
+    "location": "Nikki Beach Residences, Al Marjan Island, Ras Al Khaimah",
+    "price": 5027200,
+    "beds": "3",
+    "baths": "4",
+    "sqft": 2195,
+    "price_sqft": 2290,
+    "old_price": 5127200,
+    "new_price": 5027200,
+    "drop_aed": 100000,
+    "drop_pct": 2.0,
+    "detected_at": "2026-12-21T10:17:43.802935Z"
+  }
+]
