@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "190858911",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-ras-al-khaimah-mina-al-arab-flamingo-villas-190858911.html",
+    "title": "HOT DEAL| 2BR COMMUNITY VIEW| FOR SALE| PHASE 1",
+    "type": "Villa",
+    "location": "Flamingo Villas, Mina Al Arab, Ras Al Khaimah",
+    "price": 1730000,
+    "beds": "2",
+    "baths": "3",
+    "sqft": 1596,
+    "price_sqft": 1083,
+    "old_price": 1750000,
+    "new_price": 1730000,
+    "drop_aed": 20000,
+    "drop_pct": 1.1,
+    "detected_at": "2026-12-26T10:57:22.703013Z"
+  }
+]
