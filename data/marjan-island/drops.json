@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "191701472",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-marjan-island-playa-viva-191701472.html",
+    "title": "Sea View | Furnished | Near Casino",
+    "type": "Apartment",
+    "location": "Playa Viva, Al Marjan Island, Ras Al Khaimah",
+    "price": 600000,
+    "beds": "studio",
+    "baths": "1",
+    "sqft": 245,
+    "price_sqft": 2448,
+    "old_price": 680000,
+    "new_price": 600000,
+    "drop_aed": 80000,
+    "drop_pct": 11.8,
+    "detected_at": "2026-12-30T10:50:05.912789Z"
+  }
+]
