@@ -1,19 +1,19 @@
 [
   {
-    "id": "189520514",
-    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-hamra-village-al-hamra-waterfront-al-hamra-waterfront-tower-c-189520514.html",
-    "title": "FANTASTIC 2BR| MARINA | WYNN VIEW",
+    "id": "191266449",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-hamra-village-marina-residences-phase-3-east-191266449.html",
+    "title": "Furnished| Pool and Partial Sea View | Tenanted",
     "type": "Apartment",
-    "location": "Al Hamra Waterfront Tower C, Al Hamra Waterfront, Al Hamra Village, Ras Al Khaimah",
-    "price": 3080000,
-    "beds": "2",
-    "baths": "3",
-    "sqft": 1297,
-    "price_sqft": 2374,
-    "old_price": 3200000,
-    "new_price": 3080000,
-    "drop_aed": 120000,
-    "drop_pct": 3.8,
-    "detected_at": "2026-12-30T09:55:03.040380Z"
+    "location": "East, Marina Residences Phase 3, Al Hamra Village, Ras Al Khaimah",
+    "price": 560000,
+    "beds": "studio",
+    "baths": "1",
+    "sqft": 497,
+    "price_sqft": 1126,
+    "old_price": 650000,
+    "new_price": 560000,
+    "drop_aed": 90000,
+    "drop_pct": 13.8,
+    "detected_at": "2026-12-31T09:54:12.682792Z"
   }
 ]
