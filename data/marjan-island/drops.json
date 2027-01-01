@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "188251544",
+    "url": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-ras-al-khaimah-al-marjan-island-pacific-pacific-bora-bora-188251544.html",
+    "title": "Furnished Studio | Own Before Wynn Opens",
+    "type": "Apartment",
+    "location": "Pacific Bora Bora, Pacific, Al Marjan Island, Ras Al Khaimah",
+    "price": 670000,
+    "beds": "studio",
+    "baths": "1",
+    "sqft": 445,
+    "price_sqft": 1505,
+    "old_price": 699850,
+    "new_price": 670000,
+    "drop_aed": 29850,
+    "drop_pct": 4.3,
+    "detected_at": "2027-01-01T11:11:25.891709Z"
+  }
+]
